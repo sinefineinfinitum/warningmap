@@ -3,10 +3,14 @@ services:
     build: .
     volumes:
       - .:/app
-      - ./chroma_data:/app/chroma_data  # Чтобы база данных не удалялась при перезагрузке
     env_file:
       - .env
+    environment:
+      - WM_OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - WM_CHROMADB_PATH=/app/.chroma_data
+      - PYTHONUNBUFFERED=1
     extra_hosts:
       - "host.docker.internal:host-gateway"
     stdin_open: true
     tty: true
+    command: tail -f /dev/null

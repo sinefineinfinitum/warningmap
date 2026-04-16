@@ -1,0 +1,40 @@
+{
+  "districts": [
+    {
+      "id": "central",
+      "name": "Central District",
+      "parent_region": null,
+      "metadata": {}
+    },
+    {
+      "id": "north",
+      "name": "North District",
+      "parent_region": null,
+      "metadata": {}
+    },
+    {
+      "id": "south",
+      "name": "South District",
+      "parent_region": null,
+      "metadata": {}
+    },
+    {
+      "id": "east",
+      "name": "East District",
+      "parent_region": null,
+      "metadata": {}
+    },
+    {
+      "id": "west",
+      "name": "West District",
+      "parent_region": null,
+      "metadata": {}
+    },
+    {
+      "id": "unassigned",
+      "name": "Unassigned",
+      "parent_region": null,
+      "metadata": {}
+    }
+  ]
+}
